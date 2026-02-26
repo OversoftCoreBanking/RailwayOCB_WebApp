@@ -33,7 +33,9 @@
         "thursday": "Thursday",
         "friday": "Friday",
         "saturday": "Saturday",
-        "sunday": "Sunday"
+        "sunday": "Sunday",
+        "Female": "Female",
+        "Male": "Male"
     },
     "login": {
         "invalid.username.password": "Invalid username or password"
